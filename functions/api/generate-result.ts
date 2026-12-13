@@ -15,7 +15,7 @@ interface Env {
 }
 
 const RESULT_PATHS = ["SA", "CE", "SEC", "DML", "SRE", "CON"];
-const CLAUDE_MODEL = "claude-haiku-4-5";
+const CLAUDE_MODEL = "claude-haiku-5-5";
 
 // Lightweight per-isolate rate limit. Cloudflare runs many isolates
 // so this is best-effort abuse damping, not a hard global limit —
